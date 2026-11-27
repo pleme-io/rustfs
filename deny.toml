@@ -19,13 +19,6 @@ no-default-features = false
 version = 2
 yanked = "deny"
 ignore = [
-    # `rsa` Marvin timing sidechannel (RUSTSEC-2023-0071). Pulled in via
-    # `openidconnect` (transitive) and historically used directly. No upstream
-    # fix is available yet. Tracked separately for follow-up; remove this
-    # entry once a patched `rsa` lands in the dependency graph and any
-    # in-process RSA decryption oracles are removed.
-    # owner: rustfs-maintainers  review: 2026-07
-    { id = "RUSTSEC-2023-0071", reason = "rsa Marvin timing sidechannel; no fixed upstream version; tracked separately" },
 ]
 
 [sources]
